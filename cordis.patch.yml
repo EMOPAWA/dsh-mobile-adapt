@@ -1,0 +1,4 @@
+# Standalone client bundle layer: mounts the phone-tier UI adaptation.
+- insert:
+    - id: dsh-mobile-adapt
+      name: dsh-mobile-adapt
